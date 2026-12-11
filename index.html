@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Faysal Ahmed — EEE Portfolio</title>
+  <style>
+    :root {
+      --bg: #0f1419;
+      --surface: #161d24;
+      --text: #e6edf3;
+      --muted: #9aa7b4;
+      --border: #26303a;
+      --accent: #58a6ff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      padding: 48px 20px;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    header {
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 36px;
+    }
+
+    h1 {
+      font-size: 2.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 1rem;
+      margin-bottom: 16px;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 0.95rem;
+    }
+
+    .links a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .links a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      margin-bottom: 36px;
+    }
+
+    h2 {
+      font-size: 1.2rem;
+      font-weight: 600;
+      margin-bottom: 14px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    p {
+      color: var(--text);
+      margin-bottom: 12px;
+    }
+
+    .muted {
+      color: var(--muted);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 8px;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+      font-size: 0.95rem;
+    }
+
+    th {
+      color: var(--muted);
+      font-weight: 600;
+      width: 30%;
+      background-color: rgba(255, 255, 255, 0.02);
+    }
+
+    tr:last-child td, tr:last-child th {
+      border-bottom: none;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 8px;
+      color: var(--text);
+    }
+
+    footer {
+      margin-top: 44px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      th, td {
+        display: block;
+        width: 100%;
+      }
+      th {
+        padding-bottom: 4px;
+        border-bottom: none;
+      }
+      td {
+        padding-top: 2px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Faysal Ahmed</h1>
+      <div class="subtitle">
+        Electrical &amp; Electronic Engineering Undergraduate • VLSI, Embedded Systems &amp; Simulation
+      </div>
+      <div class="links">
+        <a href="https://github.com/faysal62" target="_blank" rel="noopener">GitHub Profile</a>
+        <a href="https://github.com/faysal62/faysal62.github.io" target="_blank" rel="noopener">Portfolio Repository</a>
+      </div>
+    </header>
+
+    <section id="about">
+      <h2>About</h2>
+      <p>
+        I am a final-year Electrical and Electronic Engineering undergraduate at the University of Asia Pacific, Dhaka. My work centers on VLSI design, embedded systems, control engineering, and circuit and system simulation.
+      </p>
+      <p class="muted">
+        I focus on turning engineering fundamentals into clean simulations, technical schematics, and structured documentation.
+      </p>
+    </section>
+
+    <section id="focus">
+      <h2>Technical Focus</h2>
+      <table>
+        <tr>
+          <th>Core Domains</th>
+          <td>VLSI Design, Embedded Systems, Control Systems</td>
+        </tr>
+        <tr>
+          <th>Simulation &amp; Code</th>
+          <td>C++, MATLAB, Simulink, System &amp; Signal Modeling</td>
+        </tr>
+        <tr>
+          <th>Drafting &amp; Tools</th>
+          <td>AutoCAD (Electrical &amp; Technical Layouts), Git &amp; GitHub, LaTeX, Microsoft Word</td>
+        </tr>
+      </table>
+    </section>
+
+    <section id="projects">
+      <h2>Selected Work</h2>
+      <table>
+        <tr>
+          <th>DC Motor PID Speed Controller</th>
+          <td>Designed and simulated a PID speed control system in MATLAB/Simulink to meet target response, stability, and steady-state accuracy criteria.</td>
+        </tr>
+        <tr>
+          <th>Signals, Systems &amp; Numerical Analysis</th>
+          <td>Implemented signal analysis, system modeling, and numerical computation tasks in MATLAB for core EEE coursework.</td>
+        </tr>
+        <tr>
+          <th>Electrical &amp; Technical Drafting</th>
+          <td>Prepared structured electrical layouts and technical drawings using AutoCAD.</td>
+        </tr>
+      </table>
+    </section>
+
+    <section id="highlights">
+      <h2>Highlights</h2>
+      <ul>
+        <li>University of Asia Pacific, Dhaka — Final-Year EEE Undergraduate (2023–2027 Cohort)</li>
+        <li>Focused on hardware design, embedded systems, and simulation-driven engineering</li>
+        <li>Prioritizing clarity, accuracy, and organized technical reporting</li>
+      </ul>
+    </section>
+
+    <footer>
+      Faysal Ahmed • Built for academic &amp; engineering portfolio presentation.
+    </footer>
+  </div>
+</body>
+</html>
