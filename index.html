@@ -51,34 +51,37 @@
       padding: 18px;
       color: var(--muted);
     }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
-      gap: 16px;
-    }
-    .project {
+    table {
+      width: 100%;
+      border-collapse: collapse;
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 8px;
-      padding: 18px;
+      overflow: hidden;
     }
-    .project h3 { font-size: 1.05rem; margin-bottom: 6px; color: var(--text); }
-    .tag {
-      display: inline-block;
-      font-size: 0.8rem;
-      color: var(--accent);
-      margin-bottom: 10px;
+    th, td {
+      text-align: left;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.92rem;
     }
-    .project p { color: var(--muted); font-size: 0.92rem; }
-    .skills-box {
+    th {
+      color: var(--text);
+      background: rgba(15, 23, 42, 0.45);
+    }
+    td { color: var(--muted); }
+    td strong { color: var(--text); }
+    tr:last-child td { border-bottom: none; }
+    .highlights {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 8px;
-      padding: 18px;
+      padding: 18px 18px 18px 34px;
+      color: var(--muted);
     }
-    .skills-box p { margin-bottom: 8px; color: var(--muted); }
-    .skills-box p:last-child { margin-bottom: 0; }
-    .skills-box strong { color: var(--text); }
+    .highlights li { margin-bottom: 6px; }
+    .highlights li:last-child { margin-bottom: 0; }
+    .highlights strong { color: var(--text); }
     footer {
       margin-top: 40px;
       padding-top: 18px;
@@ -108,47 +111,72 @@
     </section>
 
     <section>
-      <h2>Projects &amp; Lab Work</h2>
-      <div class="grid">
-        <div class="project">
-          <span class="tag">EEE 318 • MATLAB</span>
-          <h3>Ball Position Control (PD / PID)</h3>
-          <p>Modeled ball position control dynamics and designed/tuned PD and PID controllers to meet stability and response targets.</p>
-        </div>
-
-        <div class="project">
-          <span class="tag">EEE 317 • MATLAB</span>
-          <h3>4th-Order Network Analysis</h3>
-          <p>Derived transfer function and state-space models of a 4th-order electrical network and evaluated system responses.</p>
-        </div>
-
-        <div class="project">
-          <span class="tag">EEE 312 • MATLAB GUI</span>
-          <h3>Voice-Based Secure Access System</h3>
-          <p>Developed a DSP speech processing and matching workflow with a MATLAB GUI for voice-based access control.</p>
-        </div>
-
-        <div class="project">
-          <span class="tag">EEE 303 • Python</span>
-          <h3>Voice Signal Time &amp; Frequency Analysis</h3>
-          <p>Analyzed an 8 kHz voice signal via spectrogram, formants, Parseval's theorem, CTFT approximation, and AM shifting.</p>
-        </div>
-
-        <div class="project">
-          <span class="tag">EEE 104 • PSpice</span>
-          <h3>RLC Circuit &amp; Resonance Analysis</h3>
-          <p>Simulated multi-element RLC circuits for resonance tuning, current limits, phase/power factor, and lagging PF &gt; 0.80.</p>
-        </div>
-      </div>
+      <h2>Technical Focus</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Focus Area</th>
+            <th>Details</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Core Domains</strong></td>
+            <td>VLSI Design, Embedded Systems, Control Systems, DSP, Circuit Analysis</td>
+          </tr>
+          <tr>
+            <td><strong>Languages &amp; Simulation</strong></td>
+            <td>C++, MATLAB, Simulink, Python, PSpice</td>
+          </tr>
+          <tr>
+            <td><strong>Drafting &amp; Documentation</strong></td>
+            <td>AutoCAD, Git &amp; GitHub, LaTeX, Microsoft Word</td>
+          </tr>
+        </tbody>
+      </table>
     </section>
 
     <section>
-      <h2>Skills &amp; Tools</h2>
-      <div class="skills-box">
-        <p><strong>Core Domains:</strong> VLSI Design, Embedded Systems, Control Systems, DSP, Circuit Analysis</p>
-        <p><strong>Languages &amp; Simulation:</strong> C++, MATLAB, Simulink, Python, PSpice</p>
-        <p><strong>Drafting &amp; Documentation:</strong> AutoCAD, Git &amp; GitHub, LaTeX, Microsoft Word</p>
-      </div>
+      <h2>Selected Work</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Work</th>
+            <th>Summary</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Ball Position Control (PD / PID — MATLAB)</strong></td>
+            <td>Modeled ball position dynamics and designed/tuned PD and PID controllers to analyze stability, transient response, and steady-state accuracy.</td>
+          </tr>
+          <tr>
+            <td><strong>4th-Order Network Analysis (MATLAB)</strong></td>
+            <td>Derived and analyzed transfer function and state-space models of a 4th-order electrical network in MATLAB.</td>
+          </tr>
+          <tr>
+            <td><strong>Voice-Based Secure Access System (MATLAB GUI)</strong></td>
+            <td>Implemented DSP speech feature extraction and matching logic with a MATLAB GUI interface for voice access control.</td>
+          </tr>
+          <tr>
+            <td><strong>Voice Signal Analysis (Time &amp; Frequency — Python)</strong></td>
+            <td>Analyzed an 8 kHz speech signal via spectrogram, harmonics/formants, Parseval's theorem, CTFT approximation, and AM frequency shifting.</td>
+          </tr>
+          <tr>
+            <td><strong>RLC Circuit &amp; Resonance Analysis (PSpice)</strong></td>
+            <td>Simulated multi-element RLC circuits for resonance frequency tuning, current limits, phase/power factor, and lagging PF &gt; 0.80.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Highlights</h2>
+      <ul class="highlights">
+        <li><strong>University of Asia Pacific, Dhaka</strong> — Final-Year EEE Undergraduate (2023–2027 Cohort)</li>
+        <li><strong>Academic &amp; Lab Work</strong> — Circuit simulation (PSpice), DSP &amp; voice analysis (MATLAB/Python), control systems (MATLAB), and drafting (AutoCAD)</li>
+        <li><strong>Work Style</strong> — Structured problem solving, clean technical layouts, and clear documentation</li>
+      </ul>
     </section>
 
     <footer>
