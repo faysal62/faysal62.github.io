@@ -3,150 +3,89 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Faysal Ahmed — EEE Portfolio</title>
+  <title>Faysal Ahmed | EEE Portfolio</title>
   <style>
     :root {
-      --bg: #0f1419;
-      --surface: #161d24;
-      --text: #e6edf3;
-      --muted: #9aa7b4;
-      --border: #26303a;
-      --accent: #58a6ff;
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --border: #334155;
     }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
+    * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      background-color: var(--bg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
       color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      line-height: 1.65;
-      padding: 48px 20px;
+      line-height: 1.6;
+      padding: 40px 20px;
     }
-
     .container {
-      max-width: 780px;
+      max-width: 900px;
       margin: 0 auto;
     }
-
     header {
-      padding-bottom: 28px;
       border-bottom: 1px solid var(--border);
-      margin-bottom: 36px;
+      padding-bottom: 24px;
+      margin-bottom: 32px;
     }
-
-    h1 {
-      font-size: 2.1rem;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      margin-bottom: 8px;
-    }
-
-    .subtitle {
-      color: var(--muted);
-      font-size: 1rem;
-      margin-bottom: 16px;
-    }
-
-    .links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 16px;
-      font-size: 0.95rem;
-    }
-
+    h1 { font-size: 2rem; margin-bottom: 6px; }
+    .subtitle { color: var(--accent); font-weight: 600; margin-bottom: 10px; }
+    .meta { color: var(--muted); font-size: 0.95rem; }
+    .links { margin-top: 14px; display: flex; gap: 12px; flex-wrap: wrap; }
     .links a {
-      color: var(--accent);
+      color: var(--text);
       text-decoration: none;
-    }
-
-    .links a:hover {
-      text-decoration: underline;
-    }
-
-    section {
-      margin-bottom: 36px;
-    }
-
-    h2 {
-      font-size: 1.2rem;
-      font-weight: 600;
-      margin-bottom: 14px;
-      padding-bottom: 6px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    p {
-      color: var(--text);
-      margin-bottom: 12px;
-    }
-
-    .muted {
-      color: var(--muted);
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin-top: 8px;
-      background-color: var(--surface);
       border: 1px solid var(--border);
+      padding: 6px 12px;
       border-radius: 6px;
-      overflow: hidden;
-    }
-
-    th, td {
-      text-align: left;
-      padding: 12px 14px;
-      border-bottom: 1px solid var(--border);
-      vertical-align: top;
-      font-size: 0.95rem;
-    }
-
-    th {
-      color: var(--muted);
-      font-weight: 600;
-      width: 30%;
-      background-color: rgba(255, 255, 255, 0.02);
-    }
-
-    tr:last-child td, tr:last-child th {
-      border-bottom: none;
-    }
-
-    ul {
-      padding-left: 20px;
-    }
-
-    li {
-      margin-bottom: 8px;
-      color: var(--text);
-    }
-
-    footer {
-      margin-top: 44px;
-      padding-top: 20px;
-      border-top: 1px solid var(--border);
-      color: var(--muted);
       font-size: 0.9rem;
     }
-
-    @media (max-width: 600px) {
-      th, td {
-        display: block;
-        width: 100%;
-      }
-      th {
-        padding-bottom: 4px;
-        border-bottom: none;
-      }
-      td {
-        padding-top: 2px;
-      }
+    .links a:hover { border-color: var(--accent); color: var(--accent); }
+    h2 { font-size: 1.35rem; margin: 28px 0 14px; }
+    .about {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 18px;
+      color: var(--muted);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 16px;
+    }
+    .project {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 18px;
+    }
+    .project h3 { font-size: 1.05rem; margin-bottom: 6px; color: var(--text); }
+    .tag {
+      display: inline-block;
+      font-size: 0.8rem;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+    .project p { color: var(--muted); font-size: 0.92rem; }
+    .skills-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 18px;
+    }
+    .skills-box p { margin-bottom: 8px; color: var(--muted); }
+    .skills-box p:last-child { margin-bottom: 0; }
+    .skills-box strong { color: var(--text); }
+    footer {
+      margin-top: 40px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.88rem;
+      text-align: center;
     }
   </style>
 </head>
@@ -154,72 +93,66 @@
   <div class="container">
     <header>
       <h1>Faysal Ahmed</h1>
-      <div class="subtitle">
-        Electrical &amp; Electronic Engineering Undergraduate • VLSI, Embedded Systems &amp; Simulation
-      </div>
+      <div class="subtitle">VLSI &amp; Embedded Systems • Circuit, Signal &amp; Control Simulation</div>
+      <div class="meta">Final-Year EEE Undergraduate • University of Asia Pacific, Dhaka</div>
       <div class="links">
         <a href="https://github.com/faysal62" target="_blank" rel="noopener">GitHub Profile</a>
-        <a href="https://github.com/faysal62/faysal62.github.io" target="_blank" rel="noopener">Portfolio Repository</a>
       </div>
     </header>
 
-    <section id="about">
+    <section>
       <h2>About</h2>
-      <p>
-        I am a final-year Electrical and Electronic Engineering undergraduate at the University of Asia Pacific, Dhaka. My work centers on VLSI design, embedded systems, control engineering, and circuit and system simulation.
-      </p>
-      <p class="muted">
-        I focus on turning engineering fundamentals into clean simulations, technical schematics, and structured documentation.
-      </p>
+      <div class="about">
+        Final-year Electrical and Electronic Engineering student focused on VLSI design, embedded systems, control engineering, and simulation workflows using MATLAB, Python, C++, PSpice, and AutoCAD.
+      </div>
     </section>
 
-    <section id="focus">
-      <h2>Technical Focus</h2>
-      <table>
-        <tr>
-          <th>Core Domains</th>
-          <td>VLSI Design, Embedded Systems, Control Systems</td>
-        </tr>
-        <tr>
-          <th>Simulation &amp; Code</th>
-          <td>C++, MATLAB, Simulink, System &amp; Signal Modeling</td>
-        </tr>
-        <tr>
-          <th>Drafting &amp; Tools</th>
-          <td>AutoCAD (Electrical &amp; Technical Layouts), Git &amp; GitHub, LaTeX, Microsoft Word</td>
-        </tr>
-      </table>
+    <section>
+      <h2>Projects &amp; Lab Work</h2>
+      <div class="grid">
+        <div class="project">
+          <span class="tag">EEE 318 • MATLAB</span>
+          <h3>Ball Position Control (PD / PID)</h3>
+          <p>Modeled ball position control dynamics and designed/tuned PD and PID controllers to meet stability and response targets.</p>
+        </div>
+
+        <div class="project">
+          <span class="tag">EEE 317 • MATLAB</span>
+          <h3>4th-Order Network Analysis</h3>
+          <p>Derived transfer function and state-space models of a 4th-order electrical network and evaluated system responses.</p>
+        </div>
+
+        <div class="project">
+          <span class="tag">EEE 312 • MATLAB GUI</span>
+          <h3>Voice-Based Secure Access System</h3>
+          <p>Developed a DSP speech processing and matching workflow with a MATLAB GUI for voice-based access control.</p>
+        </div>
+
+        <div class="project">
+          <span class="tag">EEE 303 • Python</span>
+          <h3>Voice Signal Time &amp; Frequency Analysis</h3>
+          <p>Analyzed an 8 kHz voice signal via spectrogram, formants, Parseval's theorem, CTFT approximation, and AM shifting.</p>
+        </div>
+
+        <div class="project">
+          <span class="tag">EEE 104 • PSpice</span>
+          <h3>RLC Circuit &amp; Resonance Analysis</h3>
+          <p>Simulated multi-element RLC circuits for resonance tuning, current limits, phase/power factor, and lagging PF &gt; 0.80.</p>
+        </div>
+      </div>
     </section>
 
-    <section id="projects">
-      <h2>Selected Work</h2>
-      <table>
-        <tr>
-          <th>DC Motor PID Speed Controller</th>
-          <td>Designed and simulated a PID speed control system in MATLAB/Simulink to meet target response, stability, and steady-state accuracy criteria.</td>
-        </tr>
-        <tr>
-          <th>Signals, Systems &amp; Numerical Analysis</th>
-          <td>Implemented signal analysis, system modeling, and numerical computation tasks in MATLAB for core EEE coursework.</td>
-        </tr>
-        <tr>
-          <th>Electrical &amp; Technical Drafting</th>
-          <td>Prepared structured electrical layouts and technical drawings using AutoCAD.</td>
-        </tr>
-      </table>
-    </section>
-
-    <section id="highlights">
-      <h2>Highlights</h2>
-      <ul>
-        <li>University of Asia Pacific, Dhaka — Final-Year EEE Undergraduate (2023–2027 Cohort)</li>
-        <li>Focused on hardware design, embedded systems, and simulation-driven engineering</li>
-        <li>Prioritizing clarity, accuracy, and organized technical reporting</li>
-      </ul>
+    <section>
+      <h2>Skills &amp; Tools</h2>
+      <div class="skills-box">
+        <p><strong>Core Domains:</strong> VLSI Design, Embedded Systems, Control Systems, DSP, Circuit Analysis</p>
+        <p><strong>Languages &amp; Simulation:</strong> C++, MATLAB, Simulink, Python, PSpice</p>
+        <p><strong>Drafting &amp; Documentation:</strong> AutoCAD, Git &amp; GitHub, LaTeX, Microsoft Word</p>
+      </div>
     </section>
 
     <footer>
-      Faysal Ahmed • Built for academic &amp; engineering portfolio presentation.
+      Faysal Ahmed • B.Sc. in EEE (2023–2027), University of Asia Pacific
     </footer>
   </div>
 </body>
